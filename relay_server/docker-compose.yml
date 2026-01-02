@@ -1,0 +1,8 @@
+services:
+  pico-relay:
+    build: .
+    container_name: pico_relay_server
+    network_mode: host
+    env_file:
+      - .env
+    restart: unless-stopped
