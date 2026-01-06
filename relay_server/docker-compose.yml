@@ -2,7 +2,6 @@ services:
   pico-relay:
     build: .
     container_name: pico_relay_server
-    network_mode: host
     ports:
       - "61700:8080"
     env_file:
